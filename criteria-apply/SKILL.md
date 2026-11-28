@@ -1,9 +1,11 @@
 ---
 name: criteria-apply
 description: >-
-  Choose after analysis to fix the acceptance criteria the work goes by. Later
-  modules take its output instead of the report's table. Applies decisions;
-  judges nothing.
+  Choose to fix the acceptance criteria the work goes by, when an analysis
+  report has restated the issue's criteria. Works from the report's criteria
+  table and the criterion decisions made. Its applied criteria are what the
+  work that designs, implements, evaluates or delivers the change goes by, in
+  place of the report's table. Applies decisions; judges nothing.
 metadata:
   goal: The applied criteria are the report's criteria with every settled decision applied, in order.
 ---

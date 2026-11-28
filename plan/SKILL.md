@@ -1,10 +1,13 @@
 ---
 name: plan
 description: >-
-  Choose after design when an independent score of the design's intent is
-  needed: whether each decision is grounded, whether each criterion's
-  verification fits it, and whether the scope is right. Runs in a session
-  other than the design's. Does not change anything.
+  Choose when an independent score of a design's intent is needed: whether
+  each decision is grounded, whether each criterion's verification fits it,
+  and whether the scope is right. Works from the feature design, the
+  verification design and the applied criteria. Runs in a session other than
+  the one that wrote the designs. Its scores and findings are grounds for
+  judging the design, and a re-run of the design answers them. Does not change
+  anything.
 metadata:
   goal: Each item has a score and its ground.
 ---

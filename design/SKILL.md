@@ -1,10 +1,14 @@
 ---
 name: design
 description: >-
-  Choose after analysis and its evaluation when the change must be designed
-  before it is built. Writes a feature design and a verification design. Re-run
-  with an evaluation, findings or a build that could not proceed. Usually before
-  plan and test-first. Does not implement.
+  Choose when how to resolve the problem is found and the change must be
+  designed before it is implemented. Works from the applied criteria and the
+  analysis report, with the independent evaluation of that report when there
+  is one. Writes a feature design and a verification design: an independent
+  evaluation of the design scores them, the tests written first and the
+  implementation go by them, and the finished change is read against them.
+  Re-run with an evaluation, findings or the record of an implementation that
+  could not proceed. Does not implement.
 metadata:
   goal: "A design the build can implement and verify: the decisions with their constraints and rejected alternatives, and a verification design that says how each criterion and scope item is verified and what failure each verification catches."
 ---
@@ -18,10 +22,10 @@ Required:
 
 Helpful:
 
-- The hypothesis evaluation.
+- The independent evaluation of the analysis report.
 - The criterion decisions.
 - The target's documents.
-- On a re-run, the previous designs and, to answer, the plan evaluation, the findings or the build's blocking record.
+- On a re-run, the previous designs and, to answer, the independent evaluation of the designs, the findings or the build's blocking record.
 
 ## Exit
 

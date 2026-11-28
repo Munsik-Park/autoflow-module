@@ -1,11 +1,14 @@
 ---
 name: criterion-trace
 description: >-
-  Choose after criterion-screen when it must be known how far each confirmed
-  cause reaches beyond the points the issue reports, and whether each behavior
-  a criterion requires conflicts with the rules the code already has. Assumes
-  no fix. Runs in a session other than the screen's, given the issue and the
-  screen's review record only.
+  Choose when it must be known how far each confirmed cause reaches beyond the
+  points the issue reports, and whether each behavior a criterion requires
+  conflicts with the rules the code already has. Works from the review record
+  of a criteria review: each criterion reviewed and each case screened, with
+  the causes it confirms. Its findings say how far the problem's causes reach,
+  and the settling of the review applies or rejects each of them in the
+  review's result. Assumes no fix. Runs in a session other than the one that
+  wrote the record, given the issue and that record only.
 metadata:
   goal: >-
     For each confirmed cause, how far it reaches beyond the reported points,
@@ -18,7 +21,7 @@ metadata:
 Required:
 
 - The issue.
-- The review record criterion-screen wrote.
+- The review record: each criterion reviewed against the code and policy and each case screened, with the causes it confirms.
 
 ## Exit
 
@@ -29,7 +32,7 @@ Required:
 Each finding, with:
 
 - its question (cause reach or rule conflict);
-- whether the screen's record already had it;
+- whether the review record already had it;
 - its grounds.
 
 When the work stops, leave what was done and why it stopped.

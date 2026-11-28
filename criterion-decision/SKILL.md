@@ -2,11 +2,12 @@
 name: criterion-decision
 description: >-
   Choose when a criteria review disposes of a criterion by changing its
-  content or leaves an item undecided. Decides each point from the material
-  itself, weighing the reading it is given without taking its conclusion. Runs
-  in a new session of its own. Its decisions are the criterion decisions
-  criteria-apply and the later modules take. Does not decide how a criterion
-  is verified or how the change is made.
+  content or leaves an item undecided. Works from those points and decides
+  each from the material itself, weighing the reading it is given without
+  taking its conclusion. Runs in a new session of its own. Its decisions are
+  the criteria as decided: the fixing of the criteria the work goes by applies
+  them, and work that reads the issue's criteria takes them as decided. Does
+  not decide how a criterion is verified or how the change is made.
 metadata:
   goal: Each point put to it has a decision (the criterion kept, revised, split, excluded or added), with the text it decides and its grounds.
 ---

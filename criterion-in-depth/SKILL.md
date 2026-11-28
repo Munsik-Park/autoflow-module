@@ -1,9 +1,11 @@
 ---
 name: criterion-in-depth
 description: >-
-  Choose for a criterion whose cases the screen handed on for an in-depth look.
-  Runs once per criterion, in a session given only that criterion's target file,
-  so its verdict does not lean on the screen's.
+  Choose for a criterion whose cases the screening of a criteria review handed
+  on for an in-depth look. Works from that criterion's target file. Runs once
+  per criterion, in a session given only that file, so its verdict does not
+  lean on the one the screening gave. Its verdicts are for the settling of the
+  review, which applies or rejects each of them in the review's result.
 metadata:
   goal: >-
     Each target case of the criterion has a verdict resting on the code that

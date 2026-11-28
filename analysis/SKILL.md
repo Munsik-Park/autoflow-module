@@ -3,11 +3,14 @@ name: analysis
 description: >-
   Choose when the problem is set, by the criteria review or by the issue's
   criteria, and how to resolve it must be found before deciding on a change.
-  Takes the problem as given and finds whether a change is owed, whether code
-  is the lever, the approaches and the decision points. Restates the issue's
-  acceptance criteria. Usually after the criteria review, or first when there
-  is none, and before criteria-apply, hypothesis and design. Re-run with an
-  evaluation or findings to answer. Does not design or change code.
+  Takes the problem as given, from the criteria review's record with the
+  criteria as decided, or else from the issue's criteria, and finds whether a
+  change is owed, whether code is the lever, the approaches and the decision
+  points. Restates the issue's acceptance criteria. Its report is what the
+  fixing of the criteria the work goes by, an independent evaluation of the
+  analysis and the design of the change work from, and its scope judgments can
+  be read when the finished change is evaluated. Re-run with an evaluation or
+  findings to answer. Does not design or change code.
 metadata:
   goal: >-
     How to resolve the problem as given is found well enough to be evaluated:
