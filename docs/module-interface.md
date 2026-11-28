@@ -55,7 +55,7 @@ Each item is described in terms of the work, fully enough to do the work.
 
 - **description**
 
-  The situations in which this module is chosen. It states the situations it applies to and the way it works that set it apart from other modules doing the same work.
+  The situations in which this module is chosen, its role, and how it relates to other work. It states the situations it applies to and the way it works that set it apart from other modules doing the same work. It states what the module takes, when it works from the result of other work, and how its own result can be used, when that result serves other work: the coordination session works out from these how modules combine. It speaks of that other work by its role, what the work does or leaves, rather than by a module's name: a reader given a name weighs the name and not the role or the relation, and a description that speaks of the role holds whichever module, a user's included, does that work. Where it would say which module or stage comes before or after it, it says that relation instead, avoiding a fixed order of modules: which module runs next is the coordination session's decision, and a module a user makes can then be put into a flow.
 
 - **goal**
 
@@ -105,7 +105,7 @@ A module definition follows the `SKILL.md` format of the Agent Skills specificat
 The review module filled in with this form:
 
 - name: review
-- description: When a pull request of a single repository is checked by several reviewers and the results are gathered into one verdict
+- description: When a pull request of a single repository is checked by several reviewers and the results are gathered into one verdict. It works from the pull request; its report says whether the pull request still requires a change, and a later review of the same pull request can be given it
 - input: required is the pull request to review. What helps is the result of an earlier review, and the issue and the criteria applied to it
 - goal: The pull request review is done, and its verdict and findings are set out
 - exit: The goal is reached when every reviewer's check is gathered in the report. It stops when a reviewer cannot be run.
@@ -129,33 +129,33 @@ The version of this document is shown as a date (YYYY-MM-DD). The date is moved 
 
 ### Stages
 
-The work AutoFlow handles is divided into stages. A module does the work of one stage, and a workflow is made by choosing the stages an issue needs.
+The work AutoFlow handles is divided into stages. A module does the work of one stage. A workflow is composed for each issue, from what resolving that issue needs and what each stage adds: the coordination session weighs what the issue needs settled, made or checked, and joins the stages that add it.
 
 | Stage | What it adds | Current modules |
 | --- | --- | --- |
-| Criteria review | Whether the issue's acceptance criteria hold against the code and policies, where they apply, and which cases to look at in depth | criterion-screen, criterion-trace, criterion-in-depth, criterion-reconcile |
+| Criteria review | The settling of whether the problem the issue raises holds and what causes it: whether the issue's acceptance criteria hold against the code and policies, where they apply, how far each cause reaches, and which cases to look at in depth | criterion-screen, criterion-trace, criterion-in-depth, criterion-reconcile |
 | Criterion decision | A decision on each point the criteria review raised about an acceptance criterion's content (the criterion kept, revised, split, excluded or added), with the text it decides and its grounds | criterion-decision |
 | Analysis | How to resolve the problem as the criteria review or the issue's criteria set it: the current structure, the gap to close, whether a change is needed and whether code is the means, the approaches, decision points, and the criteria to apply to the work | analysis, criteria-apply |
 | Design | Structural decisions and their constraints, alternatives set aside, and how each criterion will be verified | design |
 | Implementation | Changes on a branch and their verification record, and the range of commits changed | test-first, build |
-| Evaluation | An independent score of an earlier stage's result, with its grounds and recommendations | hypothesis (analysis), plan (design), audit (tests-first and security of the implementation), quality (completeness) |
+| Evaluation | An independent score of another stage's result, with its grounds and recommendations | hypothesis (analysis), plan (design), audit (tests-first and security of the implementation), quality (completeness) |
 | Delivery | A pull request for the operator to look at and judge, the results and evidence for each criterion, and what could not be verified | delivery |
 | CI | The CI verdict on the pull request head, and its grounds | ci |
 | Review | A report gathering the reviewers' checks into one | review |
 
-An evaluation stage follows another stage and adds grounds for judging its result.
+An evaluation stage works from another stage's result and adds grounds for judging it: the work that left the result answers the evaluation's findings on a re-run, and whoever judges the result reads its score and grounds.
 
-A criterion decision stage follows a criteria review that disposes of a criterion by changing its content or leaves an item undecided, and the stages after it take its decisions.
+A criterion decision stage works from a criteria review's disposition that changes a criterion's content, or from an item the review leaves undecided. Its decisions are the criteria as decided: the work that fixes the criteria the work goes by applies them, and the work that reads the issue's criteria takes them as decided.
 
 ### Reference compositions
 
-Combinations that are often used. Use them as starting points, adding or removing stages to fit the issue.
+Three examples of composing a workflow. Each gives the stages one kind of issue was resolved with and what resolving it needed. A workflow composed for another issue may come out the same as one of them, hold part of one, or differ from all three.
 
-| Composition | Stages | When used |
+| Composition | Stages | What resolving the issue needed |
 | --- | --- | --- |
-| Full | Criteria review, analysis, design, implementation, delivery, CI, review; evaluation after analysis, design and implementation | When an issue is solved with AutoFlow from the start to a pull request |
-| Analysis and review | Analysis (criteria review first when the criteria are unclear), implementation and pull request outside AutoFlow, review | When finding how to resolve the problem and the review are done with AutoFlow and the implementation outside it |
-| Review only | Work and pull request outside AutoFlow, review | When reviewing a change made outside AutoFlow, or an existing pull request |
+| Full | Criteria review, analysis, design, implementation, delivery, CI, review; evaluation after analysis, design and implementation | The problem settled, how to resolve it found, and the change designed, implemented, evaluated and delivered as a reviewed pull request, all with AutoFlow |
+| Analysis and review | Criteria review, analysis, implementation and pull request outside AutoFlow, review | The problem settled and how to resolve it found with AutoFlow, the change made outside it, and its pull request reviewed with AutoFlow |
+| Review only | Work and pull request outside AutoFlow, review | A review of a change made outside AutoFlow, or of an existing pull request |
 
 ## Open questions
 
