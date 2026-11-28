@@ -149,9 +149,9 @@ A criterion decision stage works from a criteria review's disposition that chang
 
 ### Reference compositions
 
-Three examples of composing a workflow. Each gives the stages one kind of issue was resolved with and what resolving it needed. A workflow composed for another issue may come out the same as one of them, hold part of one, or differ from all three.
+The compositions below are the most basic templates for composing a workflow. A workflow can start from one and be fitted to the issue, with stages added or left out, so that the issue gets a light process or the whole one as resolving it needs. More templates can be added.
 
-| Composition | Stages | What resolving the issue needed |
+| Composition | Stages | What the template covers |
 | --- | --- | --- |
 | Full | Criteria review, analysis, design, implementation, delivery, CI, review; evaluation after analysis, design and implementation | The problem settled, how to resolve it found, and the change designed, implemented, evaluated and delivered as a reviewed pull request, all with AutoFlow |
 | Analysis and review | Criteria review, analysis, implementation and pull request outside AutoFlow, review | The problem settled and how to resolve it found with AutoFlow, the change made outside it, and its pull request reviewed with AutoFlow |
