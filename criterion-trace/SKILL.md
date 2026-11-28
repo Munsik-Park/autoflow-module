@@ -5,7 +5,8 @@ description: >-
   points the issue reports, and whether each behavior a criterion requires
   conflicts with the rules the code already has. Works from the review record
   of a criteria review: each criterion reviewed and each case screened, with
-  the causes it confirms. Its findings say how far the problem's causes reach,
+  the causes it confirms. Its findings say how far each cause reaches and
+  whether a rule or behavior in force keeps a required behavior from holding,
   and the settling of the review applies or rejects each of them in the
   review's result. Assumes no fix. Runs in a session other than the one that
   wrote the record, given the issue and that record only.

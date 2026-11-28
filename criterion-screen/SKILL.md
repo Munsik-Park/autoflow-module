@@ -3,14 +3,15 @@ name: criterion-screen
 description: >-
   Choose when it must be settled whether the problem the issue raises holds
   and what causes it, whether or not the issue's acceptance criteria are
-  clear; criteria that could lead the work wrong or short of done are checked
-  in the same review. Works from the issue, needing no other work's result.
-  Reviews each criterion: fit with the code and policy, cause, actual against
-  expected behavior, contradiction, terms and scope, size and separation,
-  testability, unverified estimates. Screens every case each criterion applies
-  to: where the behavior shows, the code that decides it, and whether it
-  holds. Its review record states whether the problem holds and its causes;
-  the tracing of how far each cause reaches and the settling of the review
+  clear, or when the criteria could lead the work wrong or short of done and
+  need checking against the code and policy. Works from the issue, needing no
+  other work's result. Reviews each criterion: fit with the code and policy,
+  cause, actual against expected behavior, contradiction, terms and scope,
+  size and separation, testability, unverified estimates. Screens every case
+  each criterion applies to: where the behavior shows, the code that decides
+  it, and whether it holds. Its review record states whether the problem holds
+  and its causes; the tracing of how far each cause reaches and whether a rule
+  in force conflicts with a required behavior, and the settling of the review,
   work from it. For each criterion with cases that need an in-depth look it
   leaves a target file, the only thing the in-depth look at those cases is
   given. Does not decide how the change will be made.

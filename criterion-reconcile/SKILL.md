@@ -2,14 +2,16 @@
 name: criterion-reconcile
 description: >-
   Choose to settle a criteria review, when its review record, the findings on
-  how far each cause reaches and any in-depth verdicts must be brought into
-  one record. Works from the three and settles each difference between them in
-  the code. Its record is the result of the review: it settles whether the
-  problem the issue raises holds and what causes it. Finding how to resolve
-  the problem takes that record as the problem as given, an independent
-  evaluation of that finding re-derives the problem from it, and a decision on
-  a criterion's content works from each disposition in it that changes a
-  criterion and each item it leaves undecided. Runs in a session of its own.
+  how far each cause reaches and on whether a rule or behavior in force keeps
+  a required behavior from holding, and any in-depth verdicts must be brought
+  into one record. Works from the three and settles each difference between
+  them in the code. Its record is the result of the review: it settles whether
+  the problem the issue raises holds and what causes it. Finding how to
+  resolve the problem takes that record as the problem as given, an
+  independent evaluation of that finding re-derives the problem from it, and a
+  decision on a criterion's content works from each disposition in it that
+  changes a criterion and each item it leaves undecided. Runs in a session of
+  its own.
 metadata:
   goal: >-
     The review record agrees with the trace and the in-depth verdicts, each
