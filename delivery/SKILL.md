@@ -2,14 +2,15 @@
 name: delivery
 description: >-
   Choose when the change is committed on its branch, its local tests pass, and
-  it must reach the operator as a pull request. Pushes the branches and opens a
-  pull request in each repository the change touches, sub-repositories
-  included, with the parent's pointer commit where one is needed. The body
-  states each acceptance criterion with its outcome and evidence, how the
-  change was shown working, what could not be verified and why, and what is
-  left undone. Usually used after the build
-  and its evaluations, before ci and review. Does not change the change's code,
-  re-run its tests or merge.
+  it must reach the operator as a pull request. Works from the change's
+  commits, the applied criteria and the report its implementation left. Pushes
+  the branches and opens a pull request in each repository the change touches,
+  sub-repositories included, with the parent's pointer commit where one is
+  needed. The body states each acceptance criterion with its outcome and
+  evidence, how the change was shown working, what could not be verified and
+  why, and what is left undone. The pull request is what the operator decides
+  on, and what a CI verdict on its head and a review work from. Does not
+  change the change's code, re-run its tests or merge.
 metadata:
   goal: Each branch of the change is pushed and has a pull request whose body lets the operator decide on it.
 ---

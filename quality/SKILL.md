@@ -1,10 +1,13 @@
 ---
 name: quality
 description: >-
-  Choose after build when an independent score is needed of whether the change
-  is complete, correct, verified and within its scope, against the acceptance
-  criteria and the design. Runs in a session other than the one that made the
-  change. Does not change anything.
+  Choose when a change is implemented and an independent score is needed of
+  whether it is complete, correct, verified and within its scope, against the
+  acceptance criteria and the design. Works from the change's commits, the
+  applied criteria and the report its implementation left. Runs in a session
+  other than the one that made the change. A re-run of the implementation
+  answers its findings, and the work that delivers the change as a pull
+  request can be given its evaluation. Does not change anything.
 metadata:
   goal: Each quality item has a score and its ground.
 ---

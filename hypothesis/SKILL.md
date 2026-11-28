@@ -1,12 +1,14 @@
 ---
 name: hypothesis
 description: >-
-  Choose after analysis when an independent score is needed of whether the
-  analysis report's conclusion is supported by its grounds, whether the report
-  kept to the problem it was given and whether the analysis reached its goal.
-  Runs in a session other than the analysis's.
-  Re-derives the grounds from the source rather than the report's account.
-  Does not change anything.
+  Choose when an independent score is needed of an analysis report: whether
+  its conclusion is supported by its grounds, whether the report kept to the
+  problem it was given and whether the analysis reached its goal. Works from
+  the report and the issue. Runs in a session other than the one that wrote
+  the report. Re-derives the grounds from the source rather than the report's
+  account. Its scores and findings are grounds for judging the analysis: a
+  re-run of the analysis answers them, and the design of the change can be
+  given them. Does not change anything.
 metadata:
   goal: Each item has a score and its ground.
 ---

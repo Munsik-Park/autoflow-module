@@ -2,9 +2,13 @@
 name: review
 description: >-
   Review one pull request with one or more reviewers and gather their reviews
-  into one verdict. Use when a pull request is to be reviewed and the result is
-  wanted as a single report: each reviewer is run on the pull request, and
+  into one verdict. Use when a pull request is to be reviewed and the result
+  is wanted as a single report: each reviewer is run on the pull request, and
   every finding is checked for whether it holds before it enters the report.
+  Works from the pull request; the criteria applied to its issue and the
+  report of an earlier review help. Its report says whether the pull request
+  still requires a change, and a later review of the same pull request can be
+  given it.
 metadata:
   goal: The pull request is reviewed, and its verdict and findings are set out in one report.
 ---

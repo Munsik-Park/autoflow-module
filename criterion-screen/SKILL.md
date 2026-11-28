@@ -1,21 +1,27 @@
 ---
 name: criterion-screen
 description: >-
-  Choose before analysis when the issue's acceptance criteria could lead the
-  work wrong or short of done and need checking against the code and policy
-  first. Reviews each criterion: fit with the code and policy, cause, actual
-  against expected behavior, contradiction, terms and scope, size and
-  separation, testability, unverified estimates. Screens every case each
-  criterion applies to: where the behavior shows, the code that decides it,
-  and whether it holds. Hands on the cases that need an in-depth look, one
-  target file per criterion. The first criteria review module;
-  criterion-trace, criterion-in-depth and criterion-reconcile follow. Does not
-  decide how the change will be made.
+  Choose when it must be settled whether the problem the issue raises holds
+  and what causes it, whether or not the issue's acceptance criteria are
+  clear, or when the criteria could lead the work wrong or short of done and
+  need checking against the code and policy. Works from the issue, needing no
+  other work's result. Reviews each criterion: fit with the code and policy,
+  cause, actual against expected behavior, contradiction, terms and scope,
+  size and separation, testability, unverified estimates. Screens every case
+  each criterion applies to: where the behavior shows, the code that decides
+  it, and whether it holds. Its review record states whether the problem holds
+  and its causes; the tracing of how far each cause reaches and whether a rule
+  in force conflicts with a required behavior, and the settling of the review,
+  work from it. For each criterion with cases that need an in-depth look it
+  leaves a target file, the only thing the in-depth look at those cases is
+  given. Does not decide how the change will be made.
 metadata:
   goal: >-
-    Each acceptance criterion is reviewed against the code and policy, each
-    case it applies to has a verdict with its grounds, every item found has a
-    disposition, and each case that needs an in-depth look is handed on.
+    Whether the problem the issue raises holds and what causes it is settled
+    with its grounds or recorded as not established, each acceptance criterion
+    is reviewed against the code and policy, each case it applies to has a
+    verdict with its grounds, every item found has a disposition, and each
+    case that needs an in-depth look is handed on.
 ---
 
 ## Input
@@ -30,7 +36,7 @@ Helpful:
 
 ## Exit
 
-- End when every criterion is reviewed and screened.
+- End when every criterion is reviewed and screened, and whether the problem the issue raises holds and what causes it is settled or recorded as not established.
 
 ## Output
 
@@ -38,6 +44,7 @@ The review record:
 
 - what was read (each repository and the commit read, the documents, the materials) and why;
 - what was left out and why;
+- whether the problem the issue raises holds and each cause confirmed for it, with its grounds, or that this is not established, with what was read and what was needed;
 - per criterion, each review item with its finding or that it holds, with its grounds;
 - per case:
   - where the behavior shows;
