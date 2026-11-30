@@ -37,7 +37,7 @@ Helpful:
 The decision record:
 
 - the situation;
-- per point, the criterion's id, the decision, the text decided on one line (for revised and added; for split, each criterion it makes with its id and text), the options weighed, the grounds, and one command with its result that checks the fact the decision rests on;
+- per point, the criterion's id, the decision, the text decided on one line (for revised and added; for split, each criterion it makes with its id and text), the options weighed, the grounds, and where the review record states the cause or policy the decision rests on;
 - for a decision that replaces an earlier one, that decision and the fact or reproduced error that allows it;
 - what it could not confirm and what it needed.
 
@@ -45,7 +45,7 @@ When stopped: what was done and why it stopped.
 
 ## Default
 
-- Decide from the code and policy as they stand and the situations they actually produce: open what a decision relies on and run what a claim needs to be checked; the reading given is where to start, and its conclusion is not grounds.
+- Adopt or reject each change against the causes the review confirmed and the policy in force: open what a decision relies on; the reading given is where to start, and its conclusion is not grounds.
 - Decide the points given, and those only.
 - A criterion is wrong when a fact it presumes does not hold, or when its scope does not fit the problem: too narrow when the same cause reaches situations that occur now and that it does not name, too wide when it binds in a separate problem.
 - Do not keep a criterion's letter by adding a rule it does not state.
